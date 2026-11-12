@@ -44,7 +44,7 @@ html[data-hero="cloud"] .home-page .capabilities{background:linear-gradient(180d
 @keyframes cloud-orbit{0%,100%{transform:translate3d(-4%,var(--cloud-foreground-scroll,0px),0) scale(1.07)}25%{transform:translate3d(0,calc(var(--cloud-foreground-scroll,0px) - 2%),0) scale(1.1)}50%{transform:translate3d(4%,var(--cloud-foreground-scroll,0px),0) scale(1.07)}75%{transform:translate3d(0,calc(var(--cloud-foreground-scroll,0px) + 2%),0) scale(1.04)}}
 @media(max-width:760px){.cloud-foreground{height:58%;opacity:.55}}
 @media(prefers-reduced-motion:reduce){.cloud-image,.cloud-foreground{animation:none!important;transform:none!important;will-change:auto}}
-.cloud-modes button{text-shadow:0 1px 5px rgba(17,51,80,.8)}
+.cloud-modes button{text-shadow:0 1px 3px rgba(17,51,80,.5)}
 /* Keep the established hero composition while accommodating the refined copy. */
 html[data-hero="cloud"] .cloud-title{font-size:clamp(43px,5.7vw,82px);line-height:1.02;margin-bottom:18px}
 .cloud-summary{max-width:590px;margin:0 0 24px;font-size:clamp(14px,1.2vw,17px);line-height:1.4}
