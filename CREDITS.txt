@@ -1,0 +1,4 @@
+Fonts: Besley and Fira Sans, SIL Open Font License 1.1 (licences in fonts/).
+Icons: Lucide, ISC licence.
+Wall texture: Poly Haven (polyhaven.com), CC0.
+Paintings in cerita/: AI-generated. The person shown is a fictional character, except Faqi, who comes from @tadi.denger.
