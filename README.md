@@ -2,27 +2,37 @@
 
 **Social Media Strategist & AI Tools Developer**
 
-A personal portfolio across AI engineering, programming, and social media. It brings content strategy and digital communication together with practical software development.
+[![Opening scene of the portfolio](img/preview.jpg)](https://rickyzakariap.github.io/)
+
+My portfolio, told as one long scroll. An orange network cable runs through every scene, from my first job as a network technician to the work I do now.
 
 [Visit the portfolio](https://rickyzakariap.github.io/)
 
-## Portfolio Highlights
+## The Story
 
-- **14** social media clients
-- **7** programming and AI projects
-- **45** marketplace tools
-- **10** professional experiences
+1. **Opening:** who I am and what I do.
+2. **2017:** keeping networks running at Infomedia.
+3. **Social media:** 500,000+ followers added and 8 million+ people reached for clients.
+4. **Writing:** Lokapala captions and Sorot Indonesia articles.
+5. **Code:** a machine that prints my latest GitHub projects. Pull the lever for more.
+6. **Kabar Kilat:** tech and AI news from [@kabarkilat.ai](https://www.instagram.com/kabarkilat.ai/), pegged to the cable.
+7. **@tadi.denger:** short scary stories. Faqi's lantern follows your cursor.
+8. **Closing:** the cable's end isn't plugged in yet. Try plugging it in.
+
+In a hurry? The menu jumps straight to work history, code, videos, articles, CVs and contact.
 
 ## Tech Stack
 
-- HTML5, CSS3, and vanilla JavaScript
-- Canvas 2D for the cable in the scrolling story, and for the ASCII animation on older pages
-- GitHub API for the live project list
-- GitHub Pages for static hosting
+- HTML, CSS and TypeScript, with no framework
+- Canvas 2D for the cable, which moves with simple spring physics
+- GitHub API for the live project list, with a saved copy as fallback
+- GitHub Pages for hosting
+
+`cerita.js` is the bundled, minified script for the home page.
 
 ## Run Locally
 
-The site is static and has no build step. From the repository root, run:
+The site is static. From the repository root, run:
 
 ```bash
 python -m http.server 8000
@@ -34,7 +44,7 @@ Then open [http://localhost:8000](http://localhost:8000).
 
 Fonts, icons, textures and artwork on the home page are listed in `CREDITS.txt`.
 
-[ASCII Kanji Sharks](https://github.com/michikusa404/ascii-kanji-sharks) by michikusa404 is included in `vendor/ascii-kanji-sharks/`. It is licensed under the MIT License; its copyright and license notice are retained in `vendor/ascii-kanji-sharks/LICENSE`.
+[ASCII Kanji Sharks](https://github.com/michikusa404/ascii-kanji-sharks) by michikusa404 is included in `vendor/ascii-kanji-sharks/` and was used in the previous design. It is licensed under the MIT License; its copyright and license notice are retained in `vendor/ascii-kanji-sharks/LICENSE`.
 
 ## Contact
 
